@@ -1,0 +1,137 @@
+:root {
+  /* Beats-inspired Rich Editorial Palette Tokens */
+  --cobalt-deep: #090e34;
+  --cobalt-rich: #17278f;
+  --cobalt-bright: #2e43d8;
+  --violet-deep: #24104f;
+  --violet-vivid: #6d28d9;
+  --lavender-soft: #c4b5fd;
+  --coral-warm: #fb7185;
+  --mint-verified: #10b981;
+  --mint-soft: #34d399;
+
+  --surface-dark: #0b0d17;
+  --surface-plum: #120d26;
+  --surface-light: #f6f6f9;
+  --surface-bone: #f2f0ec;
+  --surface-white: #ffffff;
+
+  --ink-light: #f8fafc;
+  --ink-light-muted: rgba(248, 250, 252, 0.72);
+  --ink-light-subtle: rgba(248, 250, 252, 0.48);
+
+  --ink-dark: #101322;
+  --ink-dark-muted: #52586b;
+  --ink-dark-subtle: #7c8296;
+
+  --font-display: 'Space Grotesk', 'Noto Sans Devanagari', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', 'Noto Sans Devanagari', 'Noto Sans Kannada', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --nav-height: 68px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--surface-dark);
+  color: var(--ink-light);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body.low-bandwidth * {
+  animation: none !important;
+  transition: none !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--font-display);
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--cobalt-bright);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgba(46, 67, 216, 0.35);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+
+@media print {
+
+  .top-nav,
+  .no-print {
+    display: none !important;
+  }
+}
