@@ -1,3 +1,4 @@
+ HEAD
 # VeriSkill — "The Unproven Talent: Where Ability Waits to Be Seen"
 
 AI-powered Skill Assessment, Proctoring, Digital Skill Passport, and Talent Discovery platform built with **React + Vite**, **Python FastAPI**, **Supabase Auth & PostgreSQL**, and **MediaPipe Tasks Vision**.
@@ -43,3 +44,7 @@ python -m pytest backend/tests/test_api.py -v
 # Frontend production build
 npm run build
 ```
+
+# Veriskill
+An AI-powered platform to verify, assess, and showcase individuals' skills through practical ability-based evaluations.
+ 97635554546f265b8dd54ef7bcce7f6d3230af6c
